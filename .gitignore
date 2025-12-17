@@ -1,0 +1,11 @@
+# Output files (examples are committed, but ignore generated ones)
+/output.ppm
+/output_spectral.txt
+
+# Tomo build artifacts
+*.o
+*.c
+*.ll
+
+# OS files
+.DS_Store
